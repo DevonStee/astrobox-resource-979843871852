@@ -94,6 +94,10 @@
       "en": {
         "name": "MD RIPPLE",
         "description": "## This update\n\n- Added **Xiaomi Smart Band 9**\n\n## Supported devices\n\n- Xiaomi Smart Band 10 / 11 (incl. NFC)\n- Xiaomi Smart Band 9\n- Smart Band 9 Pro / 10 Pro\n- REDMI Watch 6\n\n## About\n\nMD RIPPLE — counter-rotating, cyan and purple petals\n\nCyan shows the hour and purple shows the minute; the petals move while the digits stay in place.\n\nUpdate: made Smart Band 9 Pro / 10 Pro versions, and also added a REDMI Watch 6 version\n\nTo see the animations, AOD and how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好"
+      },
+      "ja": {
+        "name": "MD RIPPLE",
+        "description": "## 今回の更新\n\n- **Xiaomi Smart Band 9** に対応しました\n\n## 対応デバイス\n\n- Xiaomi Smart Band 10 / 11（NFC版含む）\n- Xiaomi Smart Band 9\n- Smart Band 9 Pro / 10 Pro\n- REDMI Watch 6\n\n## 説明\n\nMD RIPPLE — 逆向きに回転、シアンとパープルの花びら\n\nシアンで時、パープルで分を読みます。花びらが動き、数字はその場にとどまります。\n\n更新：Smart Band 9 Pro / 10 Pro版を作り、REDMI Watch 6版も追加しました。\n\n動きや常時表示(AOD)、使い方は小紅書（RedNote）@叫我Brin就好 をご覧ください。"
       }
     },
     "enableAstroBoxCreatorFeatures": true
